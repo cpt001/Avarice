@@ -56,6 +56,9 @@ public class IslandMaster : MonoBehaviour
     public BiomeScriptObjs biome;
     public bool resolved;
 
+    [Header("Water")]
+    public GameObject waterPrefab;
+
     private void Start()
     {
         if (isActiveAndEnabled)
@@ -81,6 +84,16 @@ public class IslandMaster : MonoBehaviour
         var main = terrainTile.Find("Main Terrain");
         if (main == null) return;
         main.GetComponent<Terrain>().terrainData.terrainLayers = biome.groundLayers;
+    }
+
+    private GameObject water;
+
+    private void ApplyWater()
+    {
+        if (waterPrefab == null) return;
+        water = Instantiate(waterPrefab, transform);         // child of the IM: dies with it
+        water.transform.position = new Vector3(transform.position.x, 0f, transform.position.z);
+        water.transform.rotation = Quaternion.identity;             // keep the box axis-aligned
     }
 
     private void IsolateIslandMaster()
@@ -125,7 +138,7 @@ public class IslandMaster : MonoBehaviour
         // Seeded pick inside the winning group
         IslandMaster winner = best[new System.Random(seed).Next(best.Count)];
 
-        if (winner == this) { resolved = true; ApplyGround(); }
+        if (winner == this) { resolved = true; ApplyGround(); ApplyWater(); }
         else gameObject.SetActive(false);
     }
 }

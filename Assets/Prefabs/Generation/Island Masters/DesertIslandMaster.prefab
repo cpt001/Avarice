@@ -49,3 +49,5 @@ MonoBehaviour:
   townsOnIsland: []
   biome: {fileID: 11400000, guid: 3963ad1d96118a64ea9304445f172c7b, type: 2}
   resolved: 0
+  waterPrefab: {fileID: 3541846344475910549, guid: 1de7d2777ca2f0749ad68d329abd02e1,
+    type: 3}

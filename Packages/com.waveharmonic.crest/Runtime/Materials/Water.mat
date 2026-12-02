@@ -78,6 +78,9 @@ Material:
     - _BUILTIN_SrcBlend: 5
     - _BUILTIN_ZWrite: 1
     - _CREST_FLOW_LOD: 1
+    - _Crest_PlanarReflectionsApplySmoothness: 0
+    - _Crest_PlanarReflectionsEnabled: 1
+    - _Crest_SSSEnabled: 0
     - _CullMode: 0
     - _CullModeForward: 0
     - _DstBlend: 10

@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3613492393785548246}
   - component: {fileID: 1488448352455170067}
+  - component: {fileID: -3842851587136911668}
   m_Layer: 0
   m_Name: Slot_Cave
   m_TagString: Untagged
@@ -39,8 +40,69 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2765095150621773064}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2c5c8b86abb145d4f8b7ad590c305f75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CaveGenerator
+  caveType: 0
+  active: 0
+  abandoned: 0
+  flooded: 0
+  collapsed: 0
+  haunted: 0
+  rimPrefab: {fileID: 919132149155446097, guid: f8cc3508dc2f43e4a98cb9c2ca500ac1,
+    type: 3}
+  terrainMask:
+    serializedVersion: 2
+    m_Bits: 256
+  baseRadius: 10
+  rimSamples: 20
+  minSteps: 10
+  maxSteps: 25
+  minStep: 2
+  maxStep: 4
+  lowElevation: 10
+  highElevation: 150
+  cover: 100
+  minRock: 3
+--- !u!114 &-3842851587136911668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2765095150621773064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dab5c7d4c32e743048dfca98e2d5914f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineContainer
+  m_Spline:
+    m_EditModeType: 1
+    m_Knots: []
+    m_MetaData: []
+    m_Closed: 0
+    m_IntData:
+      m_Data: []
+    m_FloatData:
+      m_Data: []
+    m_Float4Data:
+      m_Data: []
+    m_ObjectData:
+      m_Data: []
+  m_Splines:
+  - m_EditModeType: 1
+    m_Knots: []
+    m_MetaData: []
+    m_Closed: 0
+    m_IntData:
+      m_Data: []
+    m_FloatData:
+      m_Data: []
+    m_Float4Data:
+      m_Data: []
+    m_ObjectData:
+      m_Data: []
+  m_Knots:
+    m_KnotsLink: []

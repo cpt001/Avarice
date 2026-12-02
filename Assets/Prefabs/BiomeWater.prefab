@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4176060035441541616
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7793573259738501502}
+  - component: {fileID: 8511516467568089427}
+  - component: {fileID: 3738809615591433514}
+  - component: {fileID: 5612145377751454354}
+  m_Layer: 0
+  m_Name: BiomeWater
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7793573259738501502
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4176060035441541616}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 400, y: 1, z: 400}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8511516467568089427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4176060035441541616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b418f1bbe75494d84be07b7edbd67006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: WaveHarmonic.Crest::WaveHarmonic.Crest.Area
+  _Version: 0
+  _RenderMaximumLOD: 1
+--- !u!114 &3738809615591433514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4176060035441541616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 247a7260095bc49429a7f7cb2a4851d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: WaveHarmonic.Crest::WaveHarmonic.Crest.AbsorptionLodInput
+  _Version: 0
+  _Mode: 8
+  _Weight: 0.7644928
+  _Queue: 0
+  _Blend: 4
+  _FeatherWidth: 0.5
+  _FollowHorizontalWaveMotion: 1
+  _Data:
+    rid: 4936496732336554320
+  _DrawBounds: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 4936496732336554320
+      type: {class: AbsorptionAreaLodInputData, ns: WaveHarmonic.Crest, asm: WaveHarmonic.Crest}
+      data:
+        _Version: 0
+        _Input: {fileID: 3738809615591433514}
+        _Area: {fileID: 8511516467568089427}
+        _Color: {r: 1, g: 1, b: 1, a: 1}
+--- !u!114 &5612145377751454354
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4176060035441541616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c85179d3b43c5467da99463c8a2199ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: WaveHarmonic.Crest::WaveHarmonic.Crest.ScatteringLodInput
+  _Version: 0
+  _Mode: 8
+  _Weight: 0.1594203
+  _Queue: 0
+  _Blend: 4
+  _FeatherWidth: 0.5
+  _FollowHorizontalWaveMotion: 1
+  _Data:
+    rid: 4936496732336554321
+  _DrawBounds: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 4936496732336554321
+      type: {class: ScatteringAreaLodInputData, ns: WaveHarmonic.Crest, asm: WaveHarmonic.Crest}
+      data:
+        _Version: 0
+        _Input: {fileID: 5612145377751454354}
+        _Area: {fileID: 8511516467568089427}
+        _Color: {r: 0.754717, g: 0.60087264, b: 0.09611962, a: 0.29803923}

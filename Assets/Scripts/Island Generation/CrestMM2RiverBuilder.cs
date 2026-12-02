@@ -30,7 +30,7 @@ public class CrestMM2RiverBuilder : MonoBehaviour
         if (!Application.isPlaying) return;
         if (riverPrefab == null) { Debug.LogWarning("RiverBuilder: no prefab assigned"); return; }
 
-        Debug.Log("Spline created event");
+        //Debug.Log("Spline created event");
         foreach (var src in FindObjectsByType<SplineContainer>(FindObjectsSortMode.None))
         {
             if (src.GetComponent<RiverProcessed>()) continue;

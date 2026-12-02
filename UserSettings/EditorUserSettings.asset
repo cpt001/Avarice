@@ -5,6 +5,9 @@ EditorUserSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 5
   m_ConfigSettings:
+    GraphicsSettingsInspector_UserSettings:
+      value: 18134705175a055722080a3115371d4a0d55006876786860616b0471b8b7646aacb72ba5a52a362c3c0ee63201181433fe3e101bf3250b06144ca74c24f1190708e016c213c61a52f91c12cac80fd8edd298e1e4d1fde2cacddeacbcc1fee7eef0e3b6faa69af9ceaeaaec81a6d2c2c8c8c4b2e5dfd5ccd3f8cf
+      flags: 0
     QuickInstaller_com.unity.purchasing_installRecorded:
       value: 2550581500
       flags: 0
@@ -12,34 +15,34 @@ EditorUserSettings:
       value: 2550581500
       flags: 0
     RecentlyUsedSceneGuid-0:
-      value: 020602560754510c580b092315220a444f4e4c79742c77647c2c1831e7b9616e
-      flags: 0
-    RecentlyUsedSceneGuid-1:
       value: 5754005357500c0a095a5c741425064410154c722f7b7e692f2b1e30b0e6673c
       flags: 0
-    RecentlyUsedSceneGuid-2:
+    RecentlyUsedSceneGuid-1:
       value: 5a500c55030d5c095a0f0d7616770a44474e197a7c7a7168757f1f67b0e1373c
       flags: 0
-    RecentlyUsedSceneGuid-3:
+    RecentlyUsedSceneGuid-2:
       value: 5055015407075a5f590d557114710844444f412b7a7f23672c2f1b66b6b2666a
       flags: 0
-    RecentlyUsedSceneGuid-4:
+    RecentlyUsedSceneGuid-3:
       value: 5105025257565b0d55595e27137107444e4e4e7f7d2b72367f714967b6b8633d
       flags: 0
-    RecentlyUsedSceneGuid-5:
+    RecentlyUsedSceneGuid-4:
       value: 5306570706075b0e5e0b5e7115715e4443164b737b707167752b4c37e4e5313a
       flags: 0
-    RecentlyUsedSceneGuid-6:
+    RecentlyUsedSceneGuid-5:
       value: 07095707560c5e035e5d5a7446255944474e4d737f2a2767287e1b60e6b26461
       flags: 0
-    RecentlyUsedSceneGuid-7:
+    RecentlyUsedSceneGuid-6:
       value: 5506045153005e0e095c582011200c4445154a7a7d2971667c2c4c30e1b1366e
       flags: 0
-    RecentlyUsedSceneGuid-8:
+    RecentlyUsedSceneGuid-7:
       value: 0550005e00010a0e5c5f5c7544220a44474e412e7b2d25367b7e4531b6e5623a
       flags: 0
-    RecentlyUsedSceneGuid-9:
+    RecentlyUsedSceneGuid-8:
       value: 5a08575f5207595a0f5d59741173094444164f7d7d2a23317c7a4465bbe1646d
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 525405050604590d5f57547014215e4440154d2f2d7877632e2d4d64bab46339
       flags: 0
     lightmappingBakingProfile:
       value: 51

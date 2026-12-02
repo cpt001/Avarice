@@ -40,17 +40,17 @@ MonoBehaviour:
       - t: 255
         v: 2
       - t: 255
-        v: 1712
+        v: 1723
       - t: 255
-        v: 1713
+        v: 1724
       - t: 255
-        v: 1714
+        v: 1725
       - t: 1
         v: 15672
       - t: 255
-        v: 1820
+        v: 1831
       - t: 255
-        v: 1822
+        v: 1833
       special: 
       uniObj: {fileID: 0}
     - refId: 1
@@ -832,6 +832,12 @@ MonoBehaviour:
         v: 1708
       - t: 255
         v: 1710
+      - t: 255
+        v: 1712
+      - t: 255
+        v: 1715
+      - t: 255
+        v: 1718
       special: 
       uniObj: {fileID: 0}
     - refId: 3
@@ -18210,7 +18216,7 @@ MonoBehaviour:
       - t: 11
         v: -6120325922898837422
       - t: 11
-        v: 3
+        v: 4
       - t: 255
         v: 768
       - t: 255
@@ -18295,9 +18301,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3318147072
+        v: 3317497856
       - t: 2
-        v: 1165811712
+        v: 1165799424
       special: 
       uniObj: {fileID: 0}
     - refId: 769
@@ -19921,7 +19927,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 836
       - t: 11
         v: -1099911850008510454
       - t: 11
@@ -24195,7 +24201,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1003
       - t: 11
         v: -1209370431576866810
       - t: 11
@@ -26812,7 +26818,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1111
       - t: 11
         v: 64715055387639897
       - t: 11
@@ -27602,9 +27608,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317478363
+        v: 3320280027
       - t: 2
-        v: 1165543645
+        v: 1168895088
       special: 
       uniObj: {fileID: 0}
     - refId: 1146
@@ -27700,7 +27706,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1146
       - t: 11
         v: 42308107925192791
       - t: 11
@@ -27841,9 +27847,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3316609024
+        v: 3319410688
       - t: 2
-        v: 1165557760
+        v: 1168902145
       special: 
       uniObj: {fileID: 0}
     - refId: 1157
@@ -27894,9 +27900,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317480884
+        v: 3320282548
       - t: 2
-        v: 1166067428
+        v: 1169182437
       special: 
       uniObj: {fileID: 0}
     - refId: 1159
@@ -28019,9 +28025,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317037714
+        v: 3319839378
       - t: 2
-        v: 1165557660
+        v: 1168902095
       special: 
       uniObj: {fileID: 0}
     - refId: 1164
@@ -28072,9 +28078,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317034983
+        v: 3319836647
       - t: 2
-        v: 1166221262
+        v: 1169336271
       special: 
       uniObj: {fileID: 0}
     - refId: 1166
@@ -28125,9 +28131,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317034983
+        v: 3319836647
       - t: 2
-        v: 1166087460
+        v: 1169202469
       special: 
       uniObj: {fileID: 0}
     - refId: 1168
@@ -28178,9 +28184,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317032253
+        v: 3319833917
       - t: 2
-        v: 1166155726
+        v: 1169270735
       special: 
       uniObj: {fileID: 0}
     - refId: 1170
@@ -28357,9 +28363,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3315754301
+        v: 3318555965
       - t: 2
-        v: 1165475740
+        v: 1168861135
       special: 
       uniObj: {fileID: 0}
     - refId: 1175
@@ -28507,9 +28513,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3316199399
+        v: 3319001063
       - t: 2
-        v: 1165481202
+        v: 1168863866
       special: 
       uniObj: {fileID: 0}
     - refId: 1181
@@ -29765,7 +29771,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1217
       - t: 11
         v: -1250197497339445245
       - t: 11
@@ -38769,7 +38775,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1580
       - t: 11
         v: -739363295563087845
       - t: 11
@@ -38810,7 +38816,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1580
       - t: 11
         v: -740055987888586727
       - t: 11
@@ -38851,7 +38857,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1580
       - t: 11
         v: -740779466539663337
       - t: 11
@@ -38892,7 +38898,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1580
       - t: 11
         v: -741509542260506603
       - t: 11
@@ -38933,7 +38939,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1580
       - t: 11
         v: -742593660725493741
       - t: 11
@@ -40807,13 +40813,13 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1650
       - t: 11
         v: 374911474839060572
       - t: 11
-        v: 0
+        v: 379157788745531485
       - t: 11
-        v: 0
+        v: 379157788745531485
       special: 
       uniObj: {fileID: 0}
     - refId: 1654
@@ -41998,7 +42004,7 @@ MonoBehaviour:
       - <LinkedGenId>k__BackingField
       values:
       - t: 255
-        v: 4294967295
+        v: 1698
       - t: 11
         v: -59982757341691821
       - t: 11
@@ -42136,9 +42142,9 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317035008
+        v: 3319835989
       - t: 2
-        v: 1166284800
+        v: 1168827734
       special: 
       uniObj: {fileID: 0}
     - refId: 1708
@@ -42248,6 +42254,288 @@ MonoBehaviour:
       special: 
       uniObj: {fileID: 0}
     - refId: 1712
+      type: MapMagic.Nodes.MatrixGenerators.HolesOutput2112, MapMagic, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      altType: MapMagic.Nodes.Placeholders+InletOutletPlaceholder, MapMagic, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      fields:
+      - tolerance
+      - outputLevel
+      - enabled
+      - id
+      - version
+      - guiPosition
+      - guiSize
+      - guiPreview
+      - guiAdvanced
+      - guiDebug
+      values:
+      - t: 2
+        v: 0
+      - t: 255
+        v: 17
+      - t: 3
+        v: 1
+      - t: 11
+        v: -7476927558504677375
+      - t: 11
+        v: 4
+      - t: 255
+        v: 1713
+      - t: 255
+        v: 1714
+      - t: 3
+        v: 0
+      - t: 3
+        v: 0
+      - t: 3
+        v: 0
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1713
+      type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - x
+      - y
+      values:
+      - t: 2
+        v: 3317250048
+      - t: 2
+        v: 1166419968
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1714
+      type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - x
+      - y
+      values:
+      - t: 2
+        v: 1125515264
+      - t: 2
+        v: 1111490560
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1715
+      type: MapMagic.Nodes.ObjectsGenerators.Stroke200, MapMagic, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      altType: MapMagic.Nodes.Placeholders+InletOutletPlaceholder, MapMagic, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      fields:
+      - radius
+      - hardness
+      - sizeFactor
+      - noiseFallof
+      - noiseAmount
+      - noiseSize
+      - enabled
+      - id
+      - version
+      - guiPosition
+      - guiSize
+      - guiPreview
+      - guiAdvanced
+      - guiDebug
+      values:
+      - t: 2
+        v: 1092616192
+      - t: 2
+        v: 1065353216
+      - t: 2
+        v: 1065353216
+      - t: 3
+        v: 1
+      - t: 2
+        v: 1092616192
+      - t: 2
+        v: 1084227584
+      - t: 3
+        v: 1
+      - t: 11
+        v: -7413734227209879550
+      - t: 11
+        v: 11
+      - t: 255
+        v: 1716
+      - t: 255
+        v: 1717
+      - t: 3
+        v: 1
+      - t: 3
+        v: 0
+      - t: 3
+        v: 0
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1716
+      type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - x
+      - y
+      values:
+      - t: 2
+        v: 3317699145
+      - t: 2
+        v: 1166414409
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1717
+      type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - x
+      - y
+      values:
+      - t: 2
+        v: 1125515264
+      - t: 2
+        v: 1134133248
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1718
+      type: MapMagic.Nodes.ObjectsGenerators.Adjust200, MapMagic, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      altType: MapMagic.Nodes.Placeholders+InletOutletPlaceholder, MapMagic, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      fields:
+      - input
+      - intensityIn
+      - useRandom
+      - seed
+      - sizeFactor
+      - relativeness
+      - offsetFront
+      - offsetRight
+      - height
+      - rotation
+      - scale
+      - enabled
+      - id
+      - version
+      - guiPosition
+      - guiSize
+      - guiPreview
+      - guiAdvanced
+      - guiDebug
+      values:
+      - t: 255
+        v: 1719
+      - t: 255
+        v: 1720
+      - t: 3
+        v: 1
+      - t: 1
+        v: 12345
+      - t: 2
+        v: 0
+      - t: 255
+        v: 1064
+      - t: 255
+        v: 1065
+      - t: 255
+        v: 1065
+      - t: 255
+        v: 1065
+      - t: 255
+        v: 1065
+      - t: 255
+        v: 1721
+      - t: 3
+        v: 1
+      - t: 11
+        v: -7033295507417989117
+      - t: 11
+        v: 8
+      - t: 255
+        v: 1722
+      - t: 255
+        v: 1068
+      - t: 3
+        v: 0
+      - t: 3
+        v: 0
+      - t: 3
+        v: 0
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1719
+      type: MapMagic.Nodes.Inlet`1[[Den.Tools.TransitionsList, Den.Tools, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null]], MapMagic, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - gen
+      - id
+      - <LinkedOutletId>k__BackingField
+      - <LinkedGenId>k__BackingField
+      values:
+      - t: 255
+        v: 1718
+      - t: 11
+        v: -7033295507417989116
+      - t: 11
+        v: -62846985132048303
+      - t: 11
+        v: -62846985132048303
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1720
+      type: MapMagic.Nodes.Inlet`1[[Den.Tools.Matrices.MatrixWorld, Den.Tools, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null]], MapMagic, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - gen
+      - id
+      - <LinkedOutletId>k__BackingField
+      - <LinkedGenId>k__BackingField
+      values:
+      - t: 255
+        v: 1718
+      - t: 11
+        v: -7033295507417989115
+      - t: 11
+        v: 0
+      - t: 11
+        v: 0
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1721
+      type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - x
+      - y
+      values:
+      - t: 2
+        v: 1056964608
+      - t: 2
+        v: 1072064102
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1722
+      type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      altType: 
+      fields:
+      - x
+      - y
+      values:
+      - t: 2
+        v: 3318104064
+      - t: 2
+        v: 1165721600
+      special: 
+      uniObj: {fileID: 0}
+    - refId: 1723
       type: MapMagic.Nodes.IInlet`1[[System.Object, mscorlib, Version=4.0.0.0, Culture=neutral,
         PublicKeyToken=b77a5c561934e089]][], MapMagic, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
@@ -43054,9 +43342,15 @@ MonoBehaviour:
         v: 1114
       - t: 255
         v: 1653
+      - t: 255
+        v: 1715
+      - t: 255
+        v: 1712
+      - t: 255
+        v: 1719
       special: 
       uniObj: {fileID: 0}
-    - refId: 1713
+    - refId: 1724
       type: MapMagic.Nodes.IOutlet`1[[System.Object, mscorlib, Version=4.0.0.0, Culture=neutral,
         PublicKeyToken=b77a5c561934e089]][], MapMagic, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
@@ -43464,7 +43758,7 @@ MonoBehaviour:
       - t: 255
         v: 785
       - t: 255
-        v: 1698
+        v: 1718
       - t: 255
         v: 777
       - t: 255
@@ -43863,65 +44157,71 @@ MonoBehaviour:
         v: 1708
       - t: 255
         v: 1710
+      - t: 255
+        v: 1718
+      - t: 255
+        v: 1715
+      - t: 255
+        v: 1698
       special: 
       uniObj: {fileID: 0}
-    - refId: 1714
+    - refId: 1725
       type: MapMagic.Nodes.Auxiliary[], MapMagic, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
       fields: []
       values:
       - t: 255
-        v: 1715
+        v: 1726
       - t: 255
-        v: 1721
+        v: 1732
       - t: 255
-        v: 1725
+        v: 1736
       - t: 255
-        v: 1729
+        v: 1740
       - t: 255
-        v: 1734
+        v: 1745
       - t: 255
-        v: 1738
+        v: 1749
       - t: 255
-        v: 1742
+        v: 1753
       - t: 255
-        v: 1747
+        v: 1758
       - t: 255
-        v: 1751
+        v: 1762
       - t: 255
-        v: 1756
+        v: 1767
       - t: 255
-        v: 1761
+        v: 1772
       - t: 255
-        v: 1765
+        v: 1776
       - t: 255
-        v: 1769
+        v: 1780
       - t: 255
-        v: 1773
+        v: 1784
       - t: 255
-        v: 1777
+        v: 1788
       - t: 255
-        v: 1782
+        v: 1793
       - t: 255
-        v: 1787
+        v: 1798
       - t: 255
-        v: 1791
-      - t: 255
-        v: 1796
-      - t: 255
-        v: 1799
-      - t: 255
-        v: 1803
+        v: 1802
       - t: 255
         v: 1807
       - t: 255
-        v: 1812
+        v: 1810
       - t: 255
-        v: 1816
+        v: 1814
+      - t: 255
+        v: 1818
+      - t: 255
+        v: 1823
+      - t: 255
+        v: 1827
       special: 
       uniObj: {fileID: 0}
-    - refId: 1715
+    - refId: 1726
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -43932,32 +44232,32 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1716
+        v: 1727
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1719
+        v: 1730
       - t: 255
-        v: 1720
+        v: 1731
       special: 
       uniObj: {fileID: 0}
-    - refId: 1716
+    - refId: 1727
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Group
       uniObj: {fileID: 0}
-    - refId: 1717
+    - refId: 1728
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Drag in generators to group them
       uniObj: {fileID: 0}
-    - refId: 1718
+    - refId: 1729
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -43977,7 +44277,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1719
+    - refId: 1730
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -43991,7 +44291,7 @@ MonoBehaviour:
         v: 1149266213
       special: 
       uniObj: {fileID: 0}
-    - refId: 1720
+    - refId: 1731
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44005,7 +44305,7 @@ MonoBehaviour:
         v: 1138130944
       special: 
       uniObj: {fileID: 0}
-    - refId: 1721
+    - refId: 1732
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44016,25 +44316,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1722
+        v: 1733
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1723
+        v: 1734
       - t: 255
-        v: 1724
+        v: 1735
       special: 
       uniObj: {fileID: 0}
-    - refId: 1722
+    - refId: 1733
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Whittaker Land spawns for IMs
       uniObj: {fileID: 0}
-    - refId: 1723
+    - refId: 1734
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44048,7 +44348,7 @@ MonoBehaviour:
         v: 3288494864
       special: 
       uniObj: {fileID: 0}
-    - refId: 1724
+    - refId: 1735
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44062,7 +44362,7 @@ MonoBehaviour:
         v: 1151260129
       special: 
       uniObj: {fileID: 0}
-    - refId: 1725
+    - refId: 1736
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44073,25 +44373,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1726
-      - t: 255
-        v: 1717
-      - t: 255
-        v: 1718
-      - t: 255
-        v: 1727
+        v: 1737
       - t: 255
         v: 1728
+      - t: 255
+        v: 1729
+      - t: 255
+        v: 1738
+      - t: 255
+        v: 1739
       special: 
       uniObj: {fileID: 0}
-    - refId: 1726
+    - refId: 1737
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Scree
       uniObj: {fileID: 0}
-    - refId: 1727
+    - refId: 1738
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44105,7 +44405,7 @@ MonoBehaviour:
         v: 1161471442
       special: 
       uniObj: {fileID: 0}
-    - refId: 1728
+    - refId: 1739
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44119,7 +44419,7 @@ MonoBehaviour:
         v: 1147840568
       special: 
       uniObj: {fileID: 0}
-    - refId: 1729
+    - refId: 1740
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44130,25 +44430,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1730
+        v: 1741
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1731
+        v: 1742
       - t: 255
-        v: 1732
+        v: 1743
       - t: 255
-        v: 1733
+        v: 1744
       special: 
       uniObj: {fileID: 0}
-    - refId: 1730
+    - refId: 1741
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Cave
       uniObj: {fileID: 0}
-    - refId: 1731
+    - refId: 1742
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44168,7 +44468,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1732
+    - refId: 1743
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44182,7 +44482,7 @@ MonoBehaviour:
         v: 1165333768
       special: 
       uniObj: {fileID: 0}
-    - refId: 1733
+    - refId: 1744
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44191,12 +44491,12 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 1151997660
+        v: 1155069660
       - t: 2
         v: 1142484404
       special: 
       uniObj: {fileID: 0}
-    - refId: 1734
+    - refId: 1745
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44207,25 +44507,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1735
+        v: 1746
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1736
+        v: 1747
       - t: 255
-        v: 1737
+        v: 1748
       special: 
       uniObj: {fileID: 0}
-    - refId: 1735
+    - refId: 1746
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Town Slot Masking
       uniObj: {fileID: 0}
-    - refId: 1736
+    - refId: 1747
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44239,7 +44539,7 @@ MonoBehaviour:
         v: 1164870724
       special: 
       uniObj: {fileID: 0}
-    - refId: 1737
+    - refId: 1748
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44253,7 +44553,7 @@ MonoBehaviour:
         v: 1130452320
       special: 
       uniObj: {fileID: 0}
-    - refId: 1738
+    - refId: 1749
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44264,25 +44564,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1739
+        v: 1750
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1740
+        v: 1751
       - t: 255
-        v: 1741
+        v: 1752
       special: 
       uniObj: {fileID: 0}
-    - refId: 1739
+    - refId: 1750
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Flat Land Mask
       uniObj: {fileID: 0}
-    - refId: 1740
+    - refId: 1751
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44296,7 +44596,7 @@ MonoBehaviour:
         v: 1165802429
       special: 
       uniObj: {fileID: 0}
-    - refId: 1741
+    - refId: 1752
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44310,7 +44610,7 @@ MonoBehaviour:
         v: 1130452304
       special: 
       uniObj: {fileID: 0}
-    - refId: 1742
+    - refId: 1753
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44321,25 +44621,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1743
+        v: 1754
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1744
+        v: 1755
       - t: 255
-        v: 1745
+        v: 1756
       - t: 255
-        v: 1746
+        v: 1757
       special: 
       uniObj: {fileID: 0}
-    - refId: 1743
+    - refId: 1754
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Forest
       uniObj: {fileID: 0}
-    - refId: 1744
+    - refId: 1755
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44359,7 +44659,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1745
+    - refId: 1756
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44373,7 +44673,7 @@ MonoBehaviour:
         v: 1157777594
       special: 
       uniObj: {fileID: 0}
-    - refId: 1746
+    - refId: 1757
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44387,7 +44687,7 @@ MonoBehaviour:
         v: 1147109376
       special: 
       uniObj: {fileID: 0}
-    - refId: 1747
+    - refId: 1758
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44398,25 +44698,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1748
+        v: 1759
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1749
+        v: 1760
       - t: 255
-        v: 1750
+        v: 1761
       special: 
       uniObj: {fileID: 0}
-    - refId: 1748
+    - refId: 1759
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Forest Ground Masking
       uniObj: {fileID: 0}
-    - refId: 1749
+    - refId: 1760
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44430,7 +44730,7 @@ MonoBehaviour:
         v: 1163475732
       special: 
       uniObj: {fileID: 0}
-    - refId: 1750
+    - refId: 1761
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44444,7 +44744,7 @@ MonoBehaviour:
         v: 1135015632
       special: 
       uniObj: {fileID: 0}
-    - refId: 1751
+    - refId: 1762
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44455,25 +44755,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1752
+        v: 1763
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1753
+        v: 1764
       - t: 255
-        v: 1754
+        v: 1765
       - t: 255
-        v: 1755
+        v: 1766
       special: 
       uniObj: {fileID: 0}
-    - refId: 1752
+    - refId: 1763
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Spawns Villages
       uniObj: {fileID: 0}
-    - refId: 1753
+    - refId: 1764
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44493,7 +44793,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1754
+    - refId: 1765
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44507,7 +44807,7 @@ MonoBehaviour:
         v: 3285975040
       special: 
       uniObj: {fileID: 0}
-    - refId: 1755
+    - refId: 1766
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44521,7 +44821,7 @@ MonoBehaviour:
         v: 1146159104
       special: 
       uniObj: {fileID: 0}
-    - refId: 1756
+    - refId: 1767
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44532,25 +44832,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1757
+        v: 1768
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1758
+        v: 1769
       - t: 255
-        v: 1759
+        v: 1770
       - t: 255
-        v: 1760
+        v: 1771
       special: 
       uniObj: {fileID: 0}
-    - refId: 1757
+    - refId: 1768
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Natural Landmass
       uniObj: {fileID: 0}
-    - refId: 1758
+    - refId: 1769
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44570,7 +44870,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1759
+    - refId: 1770
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44584,7 +44884,7 @@ MonoBehaviour:
         v: 1137573888
       special: 
       uniObj: {fileID: 0}
-    - refId: 1760
+    - refId: 1771
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44598,7 +44898,7 @@ MonoBehaviour:
         v: 1145678506
       special: 
       uniObj: {fileID: 0}
-    - refId: 1761
+    - refId: 1772
       type: MapMagic.Nodes.Comment, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44609,25 +44909,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1762
+        v: 1773
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1744
+        v: 1755
       - t: 255
-        v: 1763
+        v: 1774
       - t: 255
-        v: 1764
+        v: 1775
       special: 
       uniObj: {fileID: 0}
-    - refId: 1762
+    - refId: 1773
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Top Blend takes towns into account. Bottom blend is only land.
       uniObj: {fileID: 0}
-    - refId: 1763
+    - refId: 1774
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44641,7 +44941,7 @@ MonoBehaviour:
         v: 1164242944
       special: 
       uniObj: {fileID: 0}
-    - refId: 1764
+    - refId: 1775
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44655,7 +44955,7 @@ MonoBehaviour:
         v: 1120403456
       special: 
       uniObj: {fileID: 0}
-    - refId: 1765
+    - refId: 1776
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44666,25 +44966,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1766
+        v: 1777
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1767
+        v: 1778
       - t: 255
-        v: 1768
+        v: 1779
       special: 
       uniObj: {fileID: 0}
-    - refId: 1766
+    - refId: 1777
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Texturing
       uniObj: {fileID: 0}
-    - refId: 1767
+    - refId: 1778
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44698,7 +44998,7 @@ MonoBehaviour:
         v: 1155098216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1768
+    - refId: 1779
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44712,7 +45012,7 @@ MonoBehaviour:
         v: 1149809460
       special: 
       uniObj: {fileID: 0}
-    - refId: 1769
+    - refId: 1780
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44723,25 +45023,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1770
+        v: 1781
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1771
+        v: 1782
       - t: 255
-        v: 1772
+        v: 1783
       special: 
       uniObj: {fileID: 0}
-    - refId: 1770
+    - refId: 1781
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Debug Textures
       uniObj: {fileID: 0}
-    - refId: 1771
+    - refId: 1782
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44755,7 +45055,7 @@ MonoBehaviour:
         v: 1158802870
       special: 
       uniObj: {fileID: 0}
-    - refId: 1772
+    - refId: 1783
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44769,7 +45069,7 @@ MonoBehaviour:
         v: 1139408896
       special: 
       uniObj: {fileID: 0}
-    - refId: 1773
+    - refId: 1784
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44780,25 +45080,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1774
+        v: 1785
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1775
+        v: 1786
       - t: 255
-        v: 1776
+        v: 1787
       special: 
       uniObj: {fileID: 0}
-    - refId: 1774
+    - refId: 1785
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Plant Ground Masking
       uniObj: {fileID: 0}
-    - refId: 1775
+    - refId: 1786
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44812,7 +45112,7 @@ MonoBehaviour:
         v: 1162159251
       special: 
       uniObj: {fileID: 0}
-    - refId: 1776
+    - refId: 1787
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44826,7 +45126,7 @@ MonoBehaviour:
         v: 1134353264
       special: 
       uniObj: {fileID: 0}
-    - refId: 1777
+    - refId: 1788
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44837,25 +45137,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1778
+        v: 1789
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1779
+        v: 1790
       - t: 255
-        v: 1780
+        v: 1791
       - t: 255
-        v: 1781
+        v: 1792
       special: 
       uniObj: {fileID: 0}
-    - refId: 1778
+    - refId: 1789
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Plants
       uniObj: {fileID: 0}
-    - refId: 1779
+    - refId: 1790
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44875,7 +45175,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1780
+    - refId: 1791
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44889,7 +45189,7 @@ MonoBehaviour:
         v: 1150698565
       special: 
       uniObj: {fileID: 0}
-    - refId: 1781
+    - refId: 1792
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44903,7 +45203,7 @@ MonoBehaviour:
         v: 1146814464
       special: 
       uniObj: {fileID: 0}
-    - refId: 1782
+    - refId: 1793
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44914,25 +45214,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1783
+        v: 1794
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1784
+        v: 1795
       - t: 255
-        v: 1785
+        v: 1796
       - t: 255
-        v: 1786
+        v: 1797
       special: 
       uniObj: {fileID: 0}
-    - refId: 1783
+    - refId: 1794
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Quirks
       uniObj: {fileID: 0}
-    - refId: 1784
+    - refId: 1795
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44952,7 +45252,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1785
+    - refId: 1796
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44966,7 +45266,7 @@ MonoBehaviour:
         v: 1146162224
       special: 
       uniObj: {fileID: 0}
-    - refId: 1786
+    - refId: 1797
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -44980,7 +45280,7 @@ MonoBehaviour:
         v: 1135771648
       special: 
       uniObj: {fileID: 0}
-    - refId: 1787
+    - refId: 1798
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -44991,25 +45291,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1788
+        v: 1799
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1789
+        v: 1800
       - t: 255
-        v: 1790
+        v: 1801
       special: 
       uniObj: {fileID: 0}
-    - refId: 1788
+    - refId: 1799
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Rock
       uniObj: {fileID: 0}
-    - refId: 1789
+    - refId: 1800
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45018,12 +45318,12 @@ MonoBehaviour:
       - y
       values:
       - t: 2
-        v: 3317656795
+        v: 3320458459
       - t: 2
-        v: 1165357150
+        v: 1168801840
       special: 
       uniObj: {fileID: 0}
-    - refId: 1790
+    - refId: 1801
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45037,7 +45337,7 @@ MonoBehaviour:
         v: 1135284800
       special: 
       uniObj: {fileID: 0}
-    - refId: 1791
+    - refId: 1802
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -45048,25 +45348,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1792
+        v: 1803
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1793
+        v: 1804
       - t: 255
-        v: 1794
+        v: 1805
       - t: 255
-        v: 1795
+        v: 1806
       special: 
       uniObj: {fileID: 0}
-    - refId: 1792
+    - refId: 1803
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Timber Stands
       uniObj: {fileID: 0}
-    - refId: 1793
+    - refId: 1804
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45086,7 +45386,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1794
+    - refId: 1805
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45100,7 +45400,7 @@ MonoBehaviour:
         v: 1157766257
       special: 
       uniObj: {fileID: 0}
-    - refId: 1795
+    - refId: 1806
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45114,7 +45414,7 @@ MonoBehaviour:
         v: 1146421252
       special: 
       uniObj: {fileID: 0}
-    - refId: 1796
+    - refId: 1807
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -45127,16 +45427,16 @@ MonoBehaviour:
       - t: 255
         v: 1432
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1797
+        v: 1808
       - t: 255
-        v: 1798
+        v: 1809
       special: 
       uniObj: {fileID: 0}
-    - refId: 1797
+    - refId: 1808
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45150,7 +45450,7 @@ MonoBehaviour:
         v: 1166379145
       special: 
       uniObj: {fileID: 0}
-    - refId: 1798
+    - refId: 1809
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45164,7 +45464,7 @@ MonoBehaviour:
         v: 1132698016
       special: 
       uniObj: {fileID: 0}
-    - refId: 1799
+    - refId: 1810
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -45177,16 +45477,16 @@ MonoBehaviour:
       - t: 255
         v: 1497
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1800
+        v: 1811
       - t: 255
-        v: 1801
+        v: 1812
       - t: 255
-        v: 1802
+        v: 1813
       special: 
       uniObj: {fileID: 0}
-    - refId: 1800
+    - refId: 1811
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45206,7 +45506,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1801
+    - refId: 1812
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45220,7 +45520,7 @@ MonoBehaviour:
         v: 1166950153
       special: 
       uniObj: {fileID: 0}
-    - refId: 1802
+    - refId: 1813
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45234,7 +45534,7 @@ MonoBehaviour:
         v: 1135214576
       special: 
       uniObj: {fileID: 0}
-    - refId: 1803
+    - refId: 1814
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -45245,25 +45545,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1804
+        v: 1815
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1805
+        v: 1816
       - t: 255
-        v: 1806
+        v: 1817
       special: 
       uniObj: {fileID: 0}
-    - refId: 1804
+    - refId: 1815
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: River WIP
       uniObj: {fileID: 0}
-    - refId: 1805
+    - refId: 1816
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45277,7 +45577,7 @@ MonoBehaviour:
         v: 3288520022
       special: 
       uniObj: {fileID: 0}
-    - refId: 1806
+    - refId: 1817
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45291,7 +45591,7 @@ MonoBehaviour:
         v: 1150670166
       special: 
       uniObj: {fileID: 0}
-    - refId: 1807
+    - refId: 1818
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -45302,25 +45602,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1808
+        v: 1819
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1809
+        v: 1820
       - t: 255
-        v: 1810
+        v: 1821
       - t: 255
-        v: 1811
+        v: 1822
       special: 
       uniObj: {fileID: 0}
-    - refId: 1808
+    - refId: 1819
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Volcanic Vents
       uniObj: {fileID: 0}
-    - refId: 1809
+    - refId: 1820
       type: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45340,7 +45640,7 @@ MonoBehaviour:
         v: 1065353216
       special: 
       uniObj: {fileID: 0}
-    - refId: 1810
+    - refId: 1821
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45354,7 +45654,7 @@ MonoBehaviour:
         v: 1167663849
       special: 
       uniObj: {fileID: 0}
-    - refId: 1811
+    - refId: 1822
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45368,7 +45668,7 @@ MonoBehaviour:
         v: 1141477752
       special: 
       uniObj: {fileID: 0}
-    - refId: 1812
+    - refId: 1823
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -45379,25 +45679,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1813
+        v: 1824
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1814
+        v: 1825
       - t: 255
-        v: 1815
+        v: 1826
       special: 
       uniObj: {fileID: 0}
-    - refId: 1813
+    - refId: 1824
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Habitats
       uniObj: {fileID: 0}
-    - refId: 1814
+    - refId: 1825
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45411,7 +45711,7 @@ MonoBehaviour:
         v: 1144870229
       special: 
       uniObj: {fileID: 0}
-    - refId: 1815
+    - refId: 1826
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45425,7 +45725,7 @@ MonoBehaviour:
         v: 1138476832
       special: 
       uniObj: {fileID: 0}
-    - refId: 1816
+    - refId: 1827
       type: MapMagic.Nodes.Group, MapMagic, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       altType: 
       fields:
@@ -45436,25 +45736,25 @@ MonoBehaviour:
       - guiSize
       values:
       - t: 255
-        v: 1817
+        v: 1828
       - t: 255
-        v: 1717
+        v: 1728
       - t: 255
-        v: 1718
+        v: 1729
       - t: 255
-        v: 1818
+        v: 1829
       - t: 255
-        v: 1819
+        v: 1830
       special: 
       uniObj: {fileID: 0}
-    - refId: 1817
+    - refId: 1828
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
       values: []
       special: Harvestable Plants
       uniObj: {fileID: 0}
-    - refId: 1818
+    - refId: 1829
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45468,7 +45768,7 @@ MonoBehaviour:
         v: 1150667981
       special: 
       uniObj: {fileID: 0}
-    - refId: 1819
+    - refId: 1830
       type: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45482,7 +45782,7 @@ MonoBehaviour:
         v: 1146604748
       special: 
       uniObj: {fileID: 0}
-    - refId: 1820
+    - refId: 1831
       type: MapMagic.Expose.Exposed, MapMagic, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45490,10 +45790,10 @@ MonoBehaviour:
       - serEntries
       values:
       - t: 255
-        v: 1821
+        v: 1832
       special: 
       uniObj: {fileID: 0}
-    - refId: 1821
+    - refId: 1832
       type: MapMagic.Expose.Exposed+Entry[], MapMagic, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45501,7 +45801,7 @@ MonoBehaviour:
       values: []
       special: 
       uniObj: {fileID: 0}
-    - refId: 1822
+    - refId: 1833
       type: MapMagic.Expose.Override, MapMagic, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
       altType: 
@@ -45510,12 +45810,12 @@ MonoBehaviour:
       - unityObjects
       values:
       - t: 255
-        v: 1823
+        v: 1834
       - t: 255
         v: 69
       special: 
       uniObj: {fileID: 0}
-    - refId: 1823
+    - refId: 1834
       type: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
       altType: 
       fields: []
