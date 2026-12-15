@@ -58,6 +58,9 @@ sysinfo.txt
 *.apk
 *.unitypackage
 
+# Benchmarks generated locally
+/[Bb]enchmarks/
+
 # Crashlytics generated file
 crashlytics-build.properties
 
