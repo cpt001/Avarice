@@ -17,25 +17,26 @@ public class NaturalSlot : MonoBehaviour
     }
     public SlotType slotType;
 
-    private void OnEnable() => StartCoroutine(WaitForIM());
+    private bool filled;
+
+    private void OnEnable() => SlotFiller.Register(this);
 
     private void OnDisable()
     {
+        filled = false;
         for (int i = transform.childCount - 1; i >= 0; i--)
-        {
             Destroy(transform.GetChild(i).gameObject);
-        }
     }
 
-    private IEnumerator WaitForIM()
+    // Called by SlotFiller. Returns false if the IM isn't resolved yet (try again later).
+    public bool TryFill()
     {
-        IslandMaster im = null;
-        while (im == null)
-        {
-            im = FindResolvedIM();
-            if (im == null) yield return new WaitForSeconds(0.2f);
-        }
+        if (filled) return true;
+        IslandMaster im = FindResolvedIM();
+        if (im == null) return false;
         Fill(im.biome);
+        filled = true;
+        return true;
     }
 
     private void Fill(BiomeScriptObjs b)

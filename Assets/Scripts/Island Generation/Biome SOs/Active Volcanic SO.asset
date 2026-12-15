@@ -26,44 +26,53 @@ MonoBehaviour:
     entries:
     - prefab: {fileID: 919132149155446097, guid: 06661cc31234bdf43ab4f1241310e2f2,
         type: 3}
-      weight: 100
+      weight: 2
+    fillChance: 0.15
   - natSlotType: 1
     entries:
     - prefab: {fileID: 919132149155446097, guid: 92893d0765e58354e8102c2c538e0438,
         type: 3}
-      weight: 100
+      weight: 3
+    fillChance: 0.1
   - natSlotType: 2
     entries:
     - prefab: {fileID: 919132149155446097, guid: af3791af12e34ec4ab102b0c98be8fd3,
         type: 3}
-      weight: 100
+      weight: 3
+    fillChance: 0.15
   - natSlotType: 3
     entries:
     - prefab: {fileID: 919132149155446097, guid: b4c1a08c54811254e94992d483b82187,
         type: 3}
-      weight: 100
+      weight: 2
+    fillChance: 0.15
   - natSlotType: 4
     entries:
     - prefab: {fileID: 919132149155446097, guid: dba261d719667a74b94cccc6aa28ca55,
         type: 3}
-      weight: 100
+      weight: 1
+    fillChance: 0.7
   - natSlotType: 5
     entries:
     - prefab: {fileID: 919132149155446097, guid: a839bd7e21831a94f8f2526ed90af036,
         type: 3}
-      weight: 100
+      weight: 3
+    fillChance: 0.7
   - natSlotType: 7
     entries:
     - prefab: {fileID: 919132149155446097, guid: d204145a6e7ea6847850f61c28030752,
         type: 3}
-      weight: 100
+      weight: 1
+    fillChance: 1
   - natSlotType: 6
     entries:
     - prefab: {fileID: 8438966879356356595, guid: c808dc4d7f626f448a455c689fdb7acf,
         type: 3}
-      weight: 100
+      weight: 1
+    fillChance: 1
   - natSlotType: 8
     entries:
     - prefab: {fileID: 3153191067295771530, guid: 8c9f9cfe45ef99949a9cca417cfeb3b7,
         type: 3}
-      weight: 100
+      weight: 1
+    fillChance: 1

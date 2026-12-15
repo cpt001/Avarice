@@ -42279,7 +42279,7 @@ MonoBehaviour:
       - t: 11
         v: -7476927558504677375
       - t: 11
-        v: 4
+        v: 5
       - t: 255
         v: 1713
       - t: 255
@@ -43345,8 +43345,6 @@ MonoBehaviour:
       - t: 255
         v: 1715
       - t: 255
-        v: 1712
-      - t: 255
         v: 1719
       special: 
       uniObj: {fileID: 0}
@@ -44159,8 +44157,6 @@ MonoBehaviour:
         v: 1710
       - t: 255
         v: 1718
-      - t: 255
-        v: 1715
       - t: 255
         v: 1698
       special: 

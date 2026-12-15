@@ -2,7 +2,7 @@ using UnityEngine;
 using System.Collections;
 
 [System.Serializable] public class WeightedPrefab { public GameObject prefab; public float weight = 1f; }
-[System.Serializable] public class SlotTable { public NaturalSlot.SlotType natSlotType; public WeightedPrefab[] entries; }
+[System.Serializable] public class SlotTable { public NaturalSlot.SlotType natSlotType; public WeightedPrefab[] entries; [Range(0f, 1f)] public float fillChance = 1f; }
 
 [CreateAssetMenu(menuName = "Avarice/Biome")]
 public class BiomeScriptObjs : ScriptableObject
@@ -37,6 +37,12 @@ public class BiomeScriptObjs : ScriptableObject
         {
             return null;
         }
+
+        if (rng.NextDouble() > table.fillChance)
+        {
+            return null;                 // this slot stays empty
+        }
+
         float roll = (float)(rng.NextDouble() * total);
 
         foreach (var e in table.entries)

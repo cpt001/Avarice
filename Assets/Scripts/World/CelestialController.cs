@@ -14,6 +14,8 @@ public class CelestialController : MonoBehaviour
     [SerializeField] private Light moonLight;
     [SerializeField] private float lunarCycleDays = 28f;
     [SerializeField] private float nodeCycleDays = 300f;   // ~3 in-game years with 100-day years
+    public float MoonPhase { get; private set; }
+    public float MoonElevation { get; private set; }
 
     [Header("Sun by elevation (0 = midnight, 0.5 = horizon, 1 = noon)")]
     [SerializeField] private AnimationCurve sunIntensity = AnimationCurve.EaseInOut(0.45f, 0f, 0.7f, 1.3f);
@@ -79,6 +81,8 @@ public class CelestialController : MonoBehaviour
         float fullness = (1f - Mathf.Cos(phase * Mathf.PI * 2f)) * 0.5f;       // 0 new .. 1 full
         float moonElev = Vector3.Dot(-moonRig.transform.forward, Vector3.up);
         moonLight.intensity = moonIntensity.Evaluate(Mathf.InverseLerp(-1f, 1f, moonElev)) * fullness * maxMoonIntensity;
+        MoonPhase = phase;
+        MoonElevation = moonElev;
 
         //Moon not contributing, remove light
         //moonLight.enabled = moonLight.intensity > 0.005f;
