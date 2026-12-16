@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f455236bd60f334bae4f6b84684b353, type: 3}
   m_Name: Tundra SO
   m_EditorClassIdentifier: Assembly-CSharp::BiomeScriptObjs
+  waterAbsorption: {r: 0.43529415, g: 0.8235295, b: 0.8745099, a: 1}
+  waterScattering: {r: 0.03137255, g: 0.17254902, b: 0.21960786, a: 1}
+  waterFoamTint: {r: 0.9568628, g: 0.9803922, b: 1, a: 1}
+  fogTint: {r: 0.9176471, g: 0.9568628, b: 1, a: 1}
+  fogDensityMultiplier: 0.8
   groundLayers:
   - {fileID: 8574412962073106934, guid: 2e4d75f400df39b4badb3087cd76de82, type: 2}
   - {fileID: 8574412962073106934, guid: 74c66d7b8bb3f8945b8bc0ffea0a8396, type: 2}

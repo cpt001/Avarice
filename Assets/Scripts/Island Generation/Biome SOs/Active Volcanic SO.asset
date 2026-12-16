@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f455236bd60f334bae4f6b84684b353, type: 3}
   m_Name: Active Volcanic SO
   m_EditorClassIdentifier: Assembly-CSharp::BiomeScriptObjs
+  waterAbsorption: {r: 0.49411768, g: 0.5019608, b: 0.52156866, a: 1}
+  waterScattering: {r: 0.23529413, g: 0.23529413, b: 0.23529413, a: 1}
+  waterFoamTint: {r: 0.6627451, g: 0.6509804, b: 0.63529414, a: 1}
+  fogTint: {r: 0.7843138, g: 0.7686275, b: 0.75294125, a: 1}
+  fogDensityMultiplier: 1.8
   groundLayers:
   - {fileID: 8574412962073106934, guid: 33372bc1f4a26cf47a8573e6100ff8fa, type: 2}
   - {fileID: 8574412962073106934, guid: 878b242b92a43fa46b8595675e609c91, type: 2}

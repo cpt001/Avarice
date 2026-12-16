@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f455236bd60f334bae4f6b84684b353, type: 3}
   m_Name: Ethereal SO
   m_EditorClassIdentifier: Assembly-CSharp::BiomeScriptObjs
+  waterAbsorption: {r: 0.5372549, g: 0.227451, b: 0.227451, a: 1}
+  waterScattering: {r: 0.227451, g: 0.054901965, b: 0.078431375, a: 1}
+  waterFoamTint: {r: 0.909804, g: 0.7607844, b: 0.77647066, a: 1}
+  fogTint: {r: 0.94117653, g: 0.8470589, b: 0.86274517, a: 1}
+  fogDensityMultiplier: 1.2
   groundLayers:
   - {fileID: 8574412962073106934, guid: 34daa7f1917510a4fb64e818a14c3c1d, type: 2}
   - {fileID: 8574412962073106934, guid: 6f474166d1869194d96e7278838f9a99, type: 2}

@@ -12,7 +12,7 @@ public class CelestialController : MonoBehaviour
     [Header("Moon")]
     [SerializeField] private Transform moonRig;
     [SerializeField] private Light moonLight;
-    [SerializeField] private float lunarCycleDays = 28f;
+    [SerializeField] private float lunarCycleDays = 18f;
     [SerializeField] private float nodeCycleDays = 300f;   // ~3 in-game years with 100-day years
     public float MoonPhase { get; private set; }
     public float MoonElevation { get; private set; }
@@ -32,6 +32,7 @@ public class CelestialController : MonoBehaviour
     [SerializeField] private AnimationCurve reflectionIntensity;
     [SerializeField] private AnimationCurve fogDensity;
     private Material skyMat;
+    [SerializeField] private BiomeColorFollower atmosphere;
 
     [Header("Sun Events")]
     [SerializeField] private float horizonAngle = 0f;
@@ -39,8 +40,10 @@ public class CelestialController : MonoBehaviour
     private bool sunStateKnown;
     public bool IsSunUp => sunUp;
 
+    private void OnDestroy() { if (skyMat != null) Destroy(skyMat); }
     private void Start()
     {
+        if (atmosphere == null) { atmosphere = Camera.main.GetComponent<BiomeColorFollower>(); }
         RenderSettings.sun = sunLight;
         if (RenderSettings.skybox != null)
         {
@@ -65,10 +68,17 @@ public class CelestialController : MonoBehaviour
         sunLight.color = sunColour.Evaluate(t);
         //sunLight.enabled = sunLight.intensity > 0.01f;   // no shadow cost at night
 
+        //Sky
         RenderSettings.ambientSkyColor = ambientSky.Evaluate(t);
         RenderSettings.ambientEquatorColor = ambientEquator.Evaluate(t);
         RenderSettings.ambientGroundColor = ambientGround.Evaluate(t);
-        RenderSettings.fogColor = fogColour.Evaluate(t);
+
+        //Fog
+        Color tint = atmosphere ? atmosphere.FogTint : Color.white;
+        float dMul = atmosphere ? atmosphere.FogDensityMul : 1f;
+        RenderSettings.fogColor = fogColour.Evaluate(t) * atmosphere.FogTint;
+        RenderSettings.fogDensity = fogDensity.Evaluate(t) * atmosphere.FogDensityMul;
+
 
         //Moon rotation and lighting
         float phase = (float)((clock.TotalHours / 24.0 % lunarCycleDays) / lunarCycleDays); // 0 new .. 0.5 full .. 1 new
@@ -103,7 +113,6 @@ public class CelestialController : MonoBehaviour
 
         //General visuals
         RenderSettings.reflectionIntensity = reflectionIntensity.Evaluate(t);
-        RenderSettings.fogDensity = fogDensity.Evaluate(t);
     }
 
     private void UpdateSunEvents(float altitude)

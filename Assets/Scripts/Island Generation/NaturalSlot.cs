@@ -42,7 +42,10 @@ public class NaturalSlot : MonoBehaviour
     private void Fill(BiomeScriptObjs b)
     {
         if (b == null) return;
-        Vector3 p = transform.position;
+        // Hash in MapMagic-local space, so a floating-origin shift (which moves the MapMagic root) never changes the seed.
+        var mm = GetComponentInParent<MapMagic.Core.MapMagicObject>();
+        Vector3 p = mm != null ? mm.transform.InverseTransformPoint(transform.position) : transform.position;
+
         int hash = (Mathf.RoundToInt(p.x * 10f) * 73856093) ^ (Mathf.RoundToInt(p.z * 10f) * 19349663);
         GameObject prefab = b.Pick(slotType, new System.Random(hash));
         if (prefab != null) Instantiate(prefab, transform);

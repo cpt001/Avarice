@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f455236bd60f334bae4f6b84684b353, type: 3}
   m_Name: Dormant Volcanic SO
   m_EditorClassIdentifier: Assembly-CSharp::BiomeScriptObjs
+  waterAbsorption: {r: 0.61960787, g: 0.7176471, b: 0.7803922, a: 1}
+  waterScattering: {r: 0.16862746, g: 0.23529413, b: 0.28235295, a: 1}
+  waterFoamTint: {r: 0.9333334, g: 0.94117653, b: 0.9490197, a: 1}
+  fogTint: {r: 0.9333334, g: 0.94117653, b: 0.9490197, a: 1}
+  fogDensityMultiplier: 1
   groundLayers:
   - {fileID: 8574412962073106934, guid: e200d06549fdcff4bb1ec8614ed871aa, type: 2}
   - {fileID: 8574412962073106934, guid: 2fad017bf29221e45a43bf1306f098b3, type: 2}

@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f455236bd60f334bae4f6b84684b353, type: 3}
   m_Name: Deadlands SO
   m_EditorClassIdentifier: Assembly-CSharp::BiomeScriptObjs
+  waterAbsorption: {r: 0.2901961, g: 0.3019608, b: 0.32156864, a: 1}
+  waterScattering: {r: 0.08235294, g: 0.09019608, b: 0.10196079, a: 1}
+  waterFoamTint: {r: 0.61960787, g: 0.63529414, b: 0.6509804, a: 1}
+  fogTint: {r: 0.72156864, g: 0.7372549, b: 0.75294125, a: 1}
+  fogDensityMultiplier: 1.4
   groundLayers:
   - {fileID: 8574412962073106934, guid: c4bd0b75aac146b498738db5fc8f7538, type: 2}
   - {fileID: 8574412962073106934, guid: 7c7c9628518237d4aab85533d60df47a, type: 2}

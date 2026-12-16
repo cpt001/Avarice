@@ -56,6 +56,10 @@ public class IslandMaster : MonoBehaviour
     public BiomeScriptObjs biome;
     public bool resolved;
 
+    public static readonly List<IslandMaster> Active = new List<IslandMaster>();
+    private void OnEnable() => Active.Add(this);
+    private void OnDisable() => Active.Remove(this);
+
     [Header("Water")]
     public GameObject waterPrefab;
 

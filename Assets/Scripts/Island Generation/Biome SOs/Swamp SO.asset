@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f455236bd60f334bae4f6b84684b353, type: 3}
   m_Name: Swamp SO
   m_EditorClassIdentifier: Assembly-CSharp::BiomeScriptObjs
+  waterAbsorption: {r: 0.3529412, g: 0.41960788, b: 0.18039216, a: 1}
+  waterScattering: {r: 0.227451, g: 0.227451, b: 0.10980393, a: 1}
+  waterFoamTint: {r: 0.8470589, g: 0.8000001, b: 0.6039216, a: 1}
+  fogTint: {r: 0.8470589, g: 0.87843144, b: 0.7686275, a: 1}
+  fogDensityMultiplier: 1.6
   groundLayers:
   - {fileID: 8574412962073106934, guid: d1ba43f29efc9164889d85df2e0fbfac, type: 2}
   - {fileID: 8574412962073106934, guid: 4b15fe3141f7a0e44a2c66357be68ef4, type: 2}

@@ -7,6 +7,13 @@ using System.Collections;
 [CreateAssetMenu(menuName = "Avarice/Biome")]
 public class BiomeScriptObjs : ScriptableObject
 {
+    [Header("Water & Air")]
+    public Color waterAbsorption = Color.white;
+    public Color waterScattering = Color.white;
+    //public Color waterFoamTint = Color.white;
+    public Color fogTint = Color.white;
+    [Min(0f)] public float fogDensityMultiplier = 1f;
+
     public TerrainLayer[] groundLayers;
     public SlotTable[] tables;
 

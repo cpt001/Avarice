@@ -12,6 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f455236bd60f334bae4f6b84684b353, type: 3}
   m_Name: Desert SO
   m_EditorClassIdentifier: Assembly-CSharp::BiomeScriptObjs
+  waterAbsorption: {r: 0.24705884, g: 0.7137255, b: 0.83921576, a: 1}
+  waterScattering: {r: 0.039215688, g: 0.227451, b: 0.33333334, a: 1}
+  fogTint: {r: 1, g: 1, b: 1, a: 1}
+  fogDensityMultiplier: 0.8
   groundLayers:
   - {fileID: 8574412962073106934, guid: 717e4bc11cbf39d4a911858a49d4f1ad, type: 2}
   - {fileID: 8574412962073106934, guid: 992c024d364802f458750475bb0b334c, type: 2}
