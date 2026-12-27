@@ -70,7 +70,7 @@ Material:
     - _Crest_ShadowsAffectsAmbientFactor: 0.5
     - _Crest_SunBoost: 2
     m_Colors:
-    - _Crest_AbsorptionColor: {r: 0.34162676, g: 0.6954546, b: 0.85, a: 0.1019608}
-    - _Crest_Scattering: {r: 0, g: 0.09803919, b: 0.19999996, a: 1}
+    - _Crest_AbsorptionColor: {r: 0.3067882, g: 0.6770237, b: 0.71398395, a: 0.99999905}
+    - _Crest_Scattering: {r: 0.07545321, g: 0.21623927, b: 0.2651717, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

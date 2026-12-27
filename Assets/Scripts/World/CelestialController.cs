@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using static AvariceEvents;
 
@@ -23,6 +24,12 @@ public class CelestialController : MonoBehaviour
     [SerializeField] private AnimationCurve moonIntensity = AnimationCurve.EaseInOut(0.45f, 0f, 0.7f, 1f);
     [SerializeField] private float maxMoonIntensity = 0.25f;
 
+    [Header("Stars")]
+    [SerializeField] private ParticleSystemRenderer starfield;
+    [SerializeField] private AnimationCurve starVisibility;
+    private Material starMat;
+    private static readonly int BaseColorID = Shader.PropertyToID("_BaseColor");
+
     [Header("Ambient")]
     [SerializeField] private Gradient ambientSky;
     [SerializeField] private Gradient ambientEquator;
@@ -30,7 +37,8 @@ public class CelestialController : MonoBehaviour
     [SerializeField] private Gradient fogColour;
     [SerializeField] private AnimationCurve skyExposure;
     [SerializeField] private AnimationCurve reflectionIntensity;
-    [SerializeField] private AnimationCurve fogDensity;
+    [SerializeField] private AnimationCurve fogStart;
+    [SerializeField] private AnimationCurve fogEnd;
     private Material skyMat;
     [SerializeField] private BiomeColorFollower atmosphere;
 
@@ -44,11 +52,13 @@ public class CelestialController : MonoBehaviour
     private void Start()
     {
         if (atmosphere == null) { atmosphere = Camera.main.GetComponent<BiomeColorFollower>(); }
+        if (starfield != null) starMat = starfield.material;
         RenderSettings.sun = sunLight;
         if (RenderSettings.skybox != null)
         {
             skyMat = new Material(RenderSettings.skybox);
             RenderSettings.skybox = skyMat;
+            RenderSettings.fogMode = FogMode.Linear;
         }
         else Debug.LogWarning("CelestialController: no skybox assigned in Lighting settings");
     }
@@ -77,10 +87,13 @@ public class CelestialController : MonoBehaviour
         Color tint = atmosphere ? atmosphere.FogTint : Color.white;
         float dMul = atmosphere ? atmosphere.FogDensityMul : 1f;
         RenderSettings.fogColor = fogColour.Evaluate(t) * atmosphere.FogTint;
-        RenderSettings.fogDensity = fogDensity.Evaluate(t) * atmosphere.FogDensityMul;
+        //RenderSettings.fogDensity = fogDensity.Evaluate(t) * atmosphere.FogDensityMul;
+        RenderSettings.fogStartDistance = fogStart.Evaluate(t) / dMul;
+        RenderSettings.fogEndDistance = fogEnd.Evaluate(t) / dMul;
 
-
-        //Moon rotation and lighting
+        //Moon position, rotation and lighting
+        Vector3 camPos = Camera.main.transform.position;
+        moonRig.position = camPos;
         float phase = (float)((clock.TotalHours / 24.0 % lunarCycleDays) / lunarCycleDays); // 0 new .. 0.5 full .. 1 new
         float nodeAngle = (float)(clock.TotalHours / 24.0 / nodeCycleDays) * 360f;
         float moonTilt = Mathf.Sin(nodeAngle * Mathf.Deg2Rad) * 5f;
@@ -93,6 +106,23 @@ public class CelestialController : MonoBehaviour
         moonLight.intensity = moonIntensity.Evaluate(Mathf.InverseLerp(-1f, 1f, moonElev)) * fullness * maxMoonIntensity;
         MoonPhase = phase;
         MoonElevation = moonElev;
+
+        //Stars
+        if (starMat != null){
+            starfield.transform.position = camPos;
+
+            float moonUp = Mathf.Clamp01(moonElev * 4f);
+            float moonWash = Mathf.Lerp(1f, 0.35f, fullness * moonUp);
+
+            Color c = starMat.GetColor(BaseColorID);
+            c.a = starVisibility.Evaluate(t) * moonWash;
+
+            starMat.SetColor(BaseColorID, c);
+            starfield.enabled = c.a > 0.001f;
+
+            float stellarDays = (float)(clock.TotalHours / 24.0) * (1f + 1f / clock.DaysPerYear);
+            starfield.transform.rotation = Quaternion.Euler(stellarDays * 360f, azimuth, 0f);
+        }
 
         //Moon not contributing, remove light
         //moonLight.enabled = moonLight.intensity > 0.005f;
