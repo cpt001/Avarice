@@ -17,48 +17,23 @@ using Den.Tools;
 /// - Check island render status, passes information to towns
 /// </summary>
 
-public class IslandMaster : MonoBehaviour
+public class IslandMaster : BiomeMaster
 {
-    public enum IslandBiome
-    {
-        Desert,
-        Swamp,
-        Jungle,
-        DormantVolcano,
-        ActiveVolcano,
-        Tundra,
-        Ethereal,
-        Deadlands,
-    }
+
     public IslandBiome islandBiome;     //This is set via gameobject generated with the island
+    public TerritoryOwnership islandAllegiance;
+
 
     public Dictionary<GameObject, GameObject> SupplyIncomingRequests = new Dictionary<GameObject, GameObject>();
     public Dictionary<GameObject, GameObject> SupplyOutgoingRequests = new Dictionary<GameObject, GameObject>();
 
-    public enum Allegiances
-    {
-        FactionA,
-        FactionB,
-        FactionC,
-    }
-    public Allegiances islandAllegiance;
 
     private MapMagicObject mmObject;
-    private Graph terrainGraph;
-    private MapMagic.Terrains.TerrainTile attachedTileStatus;
 
     public List<InitialTownGen> townsOnIsland = new List<InitialTownGen>();
 
     private Transform terrainTile;
-    private static HashSet<string> initializedTiles = new HashSet<string>();
-    private static Dictionary<string, int> tileSettlement = new Dictionary<string, int>();
 
-    public BiomeScriptObjs biome;
-    public bool resolved;
-
-    public static readonly List<IslandMaster> Active = new List<IslandMaster>();
-    private void OnEnable() => Active.Add(this);
-    private void OnDisable() => Active.Remove(this);
 
     [Header("Water")]
     public GameObject waterPrefab;
