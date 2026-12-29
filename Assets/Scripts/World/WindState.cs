@@ -82,8 +82,7 @@ public class WindState : MonoBehaviour
 
         Vector3 w = SampleWind(target != null ? target.position : transform.position);
         float local = w.magnitude;
-        Vector3 steadyDir = Quaternion.Euler(0f, 90f - crestDir, 0f) * Vector3.forward;   // back from Crest's +X angle to a heading
-        transform.rotation = Quaternion.LookRotation(steadyDir);
+
         zone.windMain = local / maxSpeed;
         zone.windPulseMagnitude = 0.5f + g;
 
@@ -97,10 +96,11 @@ public class WindState : MonoBehaviour
         float dirTarget = Mathf.Atan2(steadyVec.z, steadyVec.x) * Mathf.Rad2Deg;   // Crest measures from +X
         crestDir = float.IsNaN(crestDir) ? dirTarget : Mathf.LerpAngle(crestDir, dirTarget, k);
 
+        Vector3 steadyDir = Quaternion.Euler(0f, 90f - crestDir, 0f) * Vector3.forward;   // back from Crest's +X angle to a heading
+        transform.rotation = Quaternion.LookRotation(steadyDir);
 
         var water = WaveHarmonic.Crest.WaterRenderer.Instance;
         if (water != null) water.WindSpeed = crestSpeed;
-        if (water != null) water.WindDirection = crestDir;
     }
 
     private void PickNextShift(double now)

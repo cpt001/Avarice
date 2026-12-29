@@ -32,7 +32,8 @@ public class IslandMaster : BiomeMaster
 
     public List<InitialTownGen> townsOnIsland = new List<InitialTownGen>();
 
-    private Transform terrainTile;
+    public Transform terrainTile;
+    public Terrain MainTerrain => terrainTile.Find("Main Terrain").GetComponent<Terrain>();
 
 
     [Header("Water")]

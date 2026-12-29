@@ -31,6 +31,9 @@ public class CaveGenerator : MonoBehaviour
     public bool haunted;
 
     public GameObject rimPrefab;
+    [SerializeField] float rimInset = 1.0f;   // pull the rim over the hole edge
+    [SerializeField] float rimSink = 0.5f;   // bed it into the ground
+    private Terrain terrain;
 
     private void OnEnable() => StartCoroutine(Setup());
     private void OnDisable() { if (rim) Destroy(rim); rim = null; }   // MM2 pooling
@@ -48,11 +51,26 @@ public class CaveGenerator : MonoBehaviour
         }
         yield return null;   // one extra frame for the collider to catch up
 
+        terrain = im.MainTerrain;
+
         float radius = baseRadius * transform.localScale.x;
         List<Vector3> pts = SampleRim(transform.position, radius, rimSamples);
         BuildRim(pts);
-        // next: lip height -> cave type check, then the throat
+
+        // Lowest rim point = the lip (where you'd step in); highest = deepest into the hill
+        Vector3 lowest = pts[0], highest = pts[0];
+        foreach (var p in pts)
+        {
+            if (p.y < lowest.y) lowest = p;
+            if (p.y > highest.y) highest = p;
+        }
+
+        float lipHeight = lowest.y;                       // feeds lowElevation/highElevation in BuildPath
+        Vector3 inward = highest - lowest; inward.y = 0f;
+        inward = inward.sqrMagnitude > 0.01f ? inward.normalized : transform.forward;   // flat ground: any direction    
     }
+
+
 
     struct CaveProfile { public float exponent, bevel, roughness; public bool flatFloor; }
     CaveProfile GetProfile(CaveType t)
@@ -86,12 +104,16 @@ public class CaveGenerator : MonoBehaviour
         {
             float a = i * Mathf.PI * 2f / samples;
             Vector3 dir = new Vector3(Mathf.Cos(a), 0f, Mathf.Sin(a));
-            for (float r = radius * 1.05f; r < radius * 1.6f; r += 0.5f)
+
+            // CHANGED: start inside the hole (0.6) so every ray walks out to the real edge
+                for (float r = radius * 0.6f; r < radius * 1.6f; r += 0.5f)
             {
                 Vector3 p = center + dir * r;
-                if (Physics.Raycast(p + Vector3.up * 500f, Vector3.down, out var hit, 1000f, terrainMask))
+                if (IsSolid(terrain, p) && Physics.Raycast(p + Vector3.up * 500f, Vector3.down, out var hit, 1000f, terrainMask))
                 {
-                    pts.Add(hit.point);
+                    // NEW: pull the knot back over the edge and bed it slightly into the ground
+                    Vector3 inward = center - hit.point; inward.y = 0f; inward.Normalize();
+                    pts.Add(hit.point + inward * rimInset + Vector3.down * rimSink);
                     break;
                 }
             }
@@ -101,18 +123,24 @@ public class CaveGenerator : MonoBehaviour
 
     private void BuildRim(List<Vector3> pts)
     {
-        if (pts.Count < 3) return;
-        rim = Instantiate(rimPrefab, transform);
-        var container = rim.GetComponent<SplineContainer>();
+        var container = GetComponent<SplineContainer>();
         var knots = new List<BezierKnot>();
         foreach (Vector3 p in pts)
-        {
-            knots.Add(new BezierKnot(rim.transform.InverseTransformPoint(p)));
-        }
+            knots.Add(new BezierKnot(transform.InverseTransformPoint(p)));   // this object's space now, not the rim's
         container.Spline.Knots = knots;
         container.Spline.Closed = true;
         container.Spline.SetTangentMode(TangentMode.AutoSmooth);
-        rim.SetActive(true);
+        GetComponent<SplineExtrude>().Rebuild();
+    }
+
+    private bool IsSolid(Terrain t, Vector3 world)
+    {
+        var td = t.terrainData;
+        Vector3 local = world - t.transform.position;
+        int res = td.holesResolution;
+        int x = Mathf.Clamp(Mathf.FloorToInt(local.x / td.size.x * res), 0, res - 1);
+        int z = Mathf.Clamp(Mathf.FloorToInt(local.z / td.size.z * res), 0, res - 1);
+        return td.GetHoles(x, z, 1, 1)[0, 0];   // true = ground, false = hole
     }
 
     private IslandMaster FindResolvedIM()

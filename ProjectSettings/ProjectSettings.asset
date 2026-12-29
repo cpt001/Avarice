@@ -842,7 +842,7 @@ PlayerSettings:
   scriptingDefineSymbols:
     Android: 
     Server: 
-    Standalone: MAPMAGIC2;MM_NATIVE;MM_SPLINEPACKAGE
+    Standalone: MAPMAGIC2;MM_NATIVE;MM_SPLINEPACKAGE;MCSCaves
     VisionOS: 
     iPhone: 
     tvOS: 

@@ -23,7 +23,7 @@ public class SpikeTest : MonoBehaviour
             crestObj.transform.position -= shift;
             Camera.main.transform.position -= shift;
         }
-        if (Time.unscaledDeltaTime > .05f) Debug.Log($"Slow frame {Time.frameCount}: {Time.unscaledDeltaTime * 1000f:F0} ms");
+        //if (Time.unscaledDeltaTime > .05f) Debug.Log($"Slow frame {Time.frameCount}: {Time.unscaledDeltaTime * 1000f:F0} ms");
 
     }
 }
