@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 283dcbf6bfd7d1e4388ad46e5a0cc025
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248109
+  packageName: Full Sail
+  packageVersion: 1.26
+  assetPath: Assets/Full Sail/Scripts/Editor/SailEditorTool.cs
+  uploadId: 741582

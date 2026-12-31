@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 61dbe39580a85f240b767384a1b88a6d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248109
+  packageName: Full Sail
+  packageVersion: 1.26
+  assetPath: Assets/Full Sail/Scripts/Editor/RippleMapEditor.cs
+  uploadId: 741582

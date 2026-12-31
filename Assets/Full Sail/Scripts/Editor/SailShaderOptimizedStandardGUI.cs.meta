@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 2d6dacedc0800a54f9387597da9396d7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248109
+  packageName: Full Sail
+  packageVersion: 1.26
+  assetPath: Assets/Full Sail/Scripts/Editor/SailShaderOptimizedStandardGUI.cs
+  uploadId: 741582

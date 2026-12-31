@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 13139347e2ca9404ea26e9afa8b13cc8
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248109
+  packageName: Full Sail
+  packageVersion: 1.26
+  assetPath: Assets/Full Sail/Shaders/Builtin/Sails Shader Standard.shader
+  uploadId: 741582

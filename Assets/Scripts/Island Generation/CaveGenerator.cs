@@ -74,6 +74,8 @@ public class CaveGenerator : MonoBehaviour
     [SerializeField] private float endRadius = 0.15f;    // last ring's size, as a fraction of the tunnel radius
     [SerializeField] private MeshFilter clipMesh;        // CaveClip child for Crest (optional)
     [SerializeField] private float mouthChamberScale = 0.2f;   // chamber size near the mouth, as a fraction of Chamber Size
+    [SerializeField] private float capDepth = 2.5f;      // how far a collapsed cap sinks at the centre
+    [SerializeField] private float capRubble = 0.4f;     // ± lumpiness of the rubble
 
     [Header("Debug")]
     [SerializeField] private bool drawDebug = true;
@@ -100,6 +102,7 @@ public class CaveGenerator : MonoBehaviour
 
     private IEnumerator Setup()
     {
+        collapsed = false;
         IslandMaster im = null;
         int tries = 0;
         while (im == null)
@@ -147,7 +150,7 @@ public class CaveGenerator : MonoBehaviour
             path = BuildPath(start, Quaternion.AngleAxis(ang, Vector3.up) * inward, lipHeight, rng);
             if (path != null) break;
         }
-        if (path == null) yield break;   // no tunnel fits: it stays a sinkhole
+        if (path == null) { BuildCollapsedCap(edge); yield break; }   // no tunnel fits: collapsed cave
 
         if (drawDebug)
         {
@@ -238,20 +241,23 @@ public class CaveGenerator : MonoBehaviour
             {
                 Vector3 heading = Quaternion.AngleAxis(-pitch, right) * flat;
                 candidate = pos + heading * len;
+                if (!InTerrain(candidate)) break;
 
                 // under the hole there's no rock, whatever the heightmap says
                 float surface = terrain.SampleHeight(candidate) + terrain.transform.position.y;
+                if (drawDebug) Debug.DrawLine(candidate, new Vector3(candidate.x, surface, candidate.z), Color.yellow, 60f);
                 bool open = !IsSolid(terrain, candidate);
                 rock = open ? 0f : surface - candidate.y - tunnelRadius;
+                bool overLand = open || surface > seaLevelY;      // never step out under the sea
 
-                if (inShaft) { placed = true; if (rock >= minRock) underCover = true; break; }   // shaft: just keep going
-                if (rock >= minRock && surface > seaLevelY) { placed = true; underCover = true; break; }   // enough cover, still under land
+                if (inShaft) { if (overLand) { placed = true; if (rock >= minRock) underCover = true; } break; }   // shaft
+                if (rock >= minRock && overLand) { placed = true; underCover = true; break; }                       // enough cover
 
                 bool entering = !underCover && i < maxEntrySteps;
                 if (entering)
                 {
                     pitch = Mathf.Max(pitch - 10f, maxEntryPitch);   // dive a little harder each attempt
-                    if (attempt == 2 && (open || candidate.y < surface - tunnelRadius)) { placed = true; break; }
+                    if (attempt == 2 && overLand && (open || candidate.y < surface - tunnelRadius)) { placed = true; break; }
                 }
                 else
                 {
@@ -506,12 +512,88 @@ public class CaveGenerator : MonoBehaviour
     {
         for (int s = 0; s < 6; s++)
         {
+            if (!InTerrain(p)) { p = Vector3.Lerp(centre, p, 0.75f); continue; }
             if (!IsSolid(terrain, p)) return p;                            // over the hole: the mouth must stay open
             float ground = terrain.SampleHeight(p) + terrain.transform.position.y;
             if (p.y <= ground - wallSkin) return p;                        // enough rock above this vertex
             p = Vector3.Lerp(centre, p, 0.75f);                            // pull it in toward the centreline
         }
         return p;
+    }
+
+    private void BuildCollapsedCap(List<Vector3> edgePts)
+    {
+        collapsed = true;
+        int n = edgePts.Count;
+        if (caveMesh == null || n < 3) return;
+
+        Transform tf = caveMesh.transform;
+        Vector3 centre = Vector3.zero;
+        foreach (var p in edgePts) centre += p;
+        centre /= n;
+        centre.y = float.MaxValue;
+        foreach (var p in edgePts) centre.y = Mathf.Min(centre.y, p.y);   // bowl hangs off the lowest lip
+
+        float seed = (transform.position.x * 0.137f + transform.position.z * 0.311f) % 1000f;
+        float Rubble(Vector3 p) => (Mathf.PerlinNoise(seed + p.x * 0.4f, p.z * 0.4f) * 2f - 1f) * capRubble;
+
+        var verts = new List<Vector3>();
+        var uvs = new List<Vector2>();
+        float[] ringT = { 0f, 0.55f };                     // edge ring, mid ring; centre point after
+        float[] ringDrop = { funnelDrop, capDepth * 0.7f };
+        foreach (int j in new[] { 0, 1 })
+        {
+            for (int i = 0; i <= n; i++)
+            {
+                Vector3 e = edgePts[i % n];
+                Vector3 p = Vector3.Lerp(e, new Vector3(centre.x, e.y, centre.z), ringT[j]);
+                p.y = Mathf.Lerp(e.y, centre.y, ringT[j]) - ringDrop[j] + (j > 0 ? Rubble(p) : 0f);
+                verts.Add(tf.InverseTransformPoint(p));
+                uvs.Add(new Vector2(i / (float)n, j * 0.5f));
+            }
+        }
+        int mid = verts.Count;
+        Vector3 c = centre + Vector3.down * capDepth;
+        c.y += Rubble(c);
+        verts.Add(tf.InverseTransformPoint(c));
+        uvs.Add(new Vector2(0.5f, 1f));
+
+        int stride = n + 1;
+        var tris = new List<int>();
+        for (int i = 0; i < n; i++)
+        {
+            int a0 = i, a1 = i + 1, b0 = stride + i, b1 = stride + i + 1;
+            tris.AddRange(new[] { a0, b0, a1, a1, b0, b1 });
+            tris.AddRange(new[] { b0, mid, b1 });
+        }
+
+        if (caveMesh.sharedMesh != null) Destroy(caveMesh.sharedMesh);
+        var mesh = new Mesh { name = "CaveCap" };
+        mesh.SetVertices(verts);
+        mesh.SetUVs(0, uvs);
+        mesh.SetTriangles(tris, 0);
+        mesh.RecalculateNormals();
+
+        // make sure it faces up, whichever way the rim runs
+        Vector3 avg = Vector3.zero;
+        foreach (var nn in mesh.normals) avg += nn;
+        if (tf.TransformDirection(avg).y < 0f)
+        {
+            for (int t = 0; t < tris.Count; t += 3) (tris[t + 1], tris[t + 2]) = (tris[t + 2], tris[t + 1]);
+            mesh.SetTriangles(tris, 0);
+            mesh.RecalculateNormals();
+        }
+        mesh.RecalculateBounds();
+
+        caveMesh.sharedMesh = mesh;
+        var col = caveMesh.GetComponent<MeshCollider>();
+        if (col != null) col.sharedMesh = mesh;
+    }
+
+    private bool InTerrain(Vector3 p)
+    {
+        Vector3 l = p - terrain.transform.position, s = terrain.terrainData.size;
+        return l.x >= 0f && l.z >= 0f && l.x <= s.x && l.z <= s.z;
     }
 
     ///Todo

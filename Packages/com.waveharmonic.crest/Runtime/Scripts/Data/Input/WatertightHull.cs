@@ -67,7 +67,7 @@ namespace WaveHarmonic.Crest
         [Tooltip("Scales the clip input.\n\nHaving the clip input larger than the displacement input helps to ensure the surface is fully removed inside.")]
         [@Hide(nameof(_Mode), nameof(WatertightHullMode.Clip))]
         [@Enable(nameof(_UseClipWithDisplacement))]
-        [@Range(1.0f, 1.1f)]
+        [@Range(1.0f, 1.3f)]
         [@GenerateAPI]
         [@SerializeField]
         float _ClipScale = 1.05f;

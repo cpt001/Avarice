@@ -1,4 +1,3 @@
-using Unity.VisualScripting;
 using UnityEngine;
 using static AvariceEvents;
 
@@ -153,6 +152,7 @@ public class CelestialController : MonoBehaviour
         {
             sunUp = up;
             sunStateKnown = true;
+            LightFlicker.SetNight(!sunUp, instant: true);   // whatever WorldClock's own night check is
             return;
         }
         if (up == sunUp)
